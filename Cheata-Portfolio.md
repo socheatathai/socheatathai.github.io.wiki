@@ -1,5 +1,3 @@
-# Cheata Portfolio
-
 Welcome to the **socheatathai.github.io** wiki.
 
 This page talks about **Thai Socheata** and gives a simple introduction to his background, interests, and portfolio.
