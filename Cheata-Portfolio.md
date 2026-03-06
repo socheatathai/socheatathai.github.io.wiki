@@ -1,47 +1,33 @@
-Welcome to the **socheatathai.github.io** wiki.
+# About Cheata
 
-This page talks about **Thai Socheata** and gives a simple introduction to his background, interests, and portfolio.
+Hi, I’m Cheata from Tboung Khmum Province, Cambodia. I am a web developer who is passionate about coding, learning new technologies, and improving step by step.
 
-## About Thai Socheata
+I studied Computer Science at the Royal University of Phnom Penh (RUPP), where I developed a strong foundation in programming, software development, and database systems. Over time, I have grown from an intern into a professional developer through real-world experience in both backend and frontend development.
 
-Cheata is a passionate web developer from Cambodia who enjoys building modern and useful websites. He is interested in both front-end and back-end development and likes turning ideas into real digital products.
+Currently, I work as a Frontend Developer at **Everlast Information & Apps Dev Co., Ltd.** Before that, I worked as a **Full Stack Developer** at **Phillip General Insurance (Cambodia) Plc.** and as a **Junior Backend Developer** at **dreamsLAB**, where I also began my journey as an intern.
 
-From learning basic web design to exploring more advanced tools and frameworks, Cheata continues to improve his skills through practice and personal projects.
+My technical experience includes React.js, Next.js, Vue.js, Nuxt.js, Laravel, NestJS, Express.js, Prisma ORM, PostgreSQL, MySQL, Redux, Pinia, Jotai, Tailwind CSS, and React Query. I also have experience with deployment and hosting using DigitalOcean Droplets (VPS) and cPanel shared hosting.
 
-## Interests
+## Experience
 
-- Web development
-- UI and website design
-- Learning new technologies
-- Building personal and client projects
-- Creating clean and practical digital experiences
+- **Frontend Developer** — Everlast Information & Apps Dev Co., Ltd.  
+  *Oct 2025 - Present*
 
-## Portfolio Purpose
+- **Full Stack Developer** — Phillip General Insurance (Cambodia) Plc.  
+  *Jan 2025 - Oct 2025*
 
-This portfolio website was created to showcase:
+- **Junior Backend Developer** — dreamsLAB  
+  *Jan 2024 - Dec 2024*
 
-- Personal profile
-- Projects and experiments
-- Skills and learning journey
-- Contact and online presence
+- **Intern** — dreamsLAB  
+  *Aug 2023 - Jan 2024*
 
 ## Education
 
-Cheata is studying at **RUPP** and continues to grow his knowledge in technology and software development.
+- **Bachelor's Degree in Computer Science**  
+  Royal University of Phnom Penh (RUPP)  
+  *Dec 2020 - May 2024*
 
-## Projects
+## Goal
 
-The portfolio includes several project types, such as:
-
-- E-commerce websites
-- Landing pages
-- Dashboard exploration
-- Personal portfolio pages
-
-## Vision
-
-Cheata wants to keep growing as a developer, build meaningful projects, and create websites that are useful, modern, and easy to use.
-
----
-
-Thank you for visiting the Cheata portfolio wiki.
+My goal is to continue growing as a developer, build meaningful products, and use technology to create value for people and society.
